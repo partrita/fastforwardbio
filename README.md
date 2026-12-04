@@ -1,5 +1,7 @@
 # The FastForward Bio
 
+[![Django 5.2](https://img.shields.io/badge/Django-5.2-092E20?logo=django&logoColor=white)](https://www.djangoproject.com/)
+
 This is the homepage for a fictional biotechnology company. The company information is fictitious and the homepage is implemented using Django, a Python web framework.
 
 ## About
