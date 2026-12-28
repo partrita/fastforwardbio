@@ -1,0 +1,10 @@
+[project]
+name = "fastforwardbio"
+version = "0.1.0"
+description = "Homepage for FastForward Bio built with Django"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django>=5.2",
+    "pytz>=2020.1",
+]
