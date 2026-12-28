@@ -1,22 +1,20 @@
-    {% load static %}
-	 <header class="text-gray-700 body-font border-b border-gray-300 ">
-            <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
-                <a href="{% url 'page:index'%}"
-                    class="flex title-font font-medium items-center text-gray-900 mb-4 md:mb-0">
-                    <img src='{% static "logo_transparent.png" %}' width="50" height="50">
-                </a>
-                <nav class="md:ml-auto md:mr-auto flex flex-wrap items-center text-base justify-center">
-				    <a class="mr-5 hover:text-black font-semibold my-3" href="{% url 'page:about' %}">About us</a>
-                    <a class="mr-5 hover:text-black font-semibold my-3" href="{% url 'page:business' %}">Business</a>
-                    <a class="mr-5 hover:text-black font-semibold my-3" href="{% url 'page:science' %}">Science</a>
-                    <a class="mr-5 hover:text-black font-semibold my-3" href="{% url 'page:product' %}">Products</a>
-                    <a class="mr-5 hover:text-black font-semibold my-3" href="{% url 'page:career' %}">Career</a>
-                </nav>
-                <a  href="{% url 'page:plan' %}" class="">
-                <button class=" border-2 border-black  text-black block rounded-sm font-bold py-4 px-6 mr-2 flex items-center hover:bg-white hover:text-indigo-500 transition ease-in-out duration-700 md:mt-0">
-                    See Plans
-                </button>
-                </a>
-            </div>
-        </header>
-        <!---End Global Header-->
+{% load static %}
+<header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="container mx-auto flex flex-wrap px-6 py-4 flex-col md:flex-row items-center justify-between gap-4">
+        <a href="{% url 'page:index' %}" class="flex items-center gap-3 text-slate-900">
+            <img src="{% static 'logo_transparent.png' %}" alt="FastForward Bio 로고" class="w-10 h-10 object-contain">
+            <span class="text-lg font-bold tracking-tight text-slate-900">FastForward Bio</span>
+        </a>
+        <nav class="flex flex-wrap items-center justify-center gap-6 text-sm font-semibold text-slate-600">
+            <a class="hover:text-indigo-700 transition-colors" href="{% url 'page:about' %}">회사소개</a>
+            <a class="hover:text-indigo-700 transition-colors" href="{% url 'page:business' %}">사업영역</a>
+            <a class="hover:text-indigo-700 transition-colors" href="{% url 'page:science' %}">R&amp;D</a>
+            <a class="hover:text-indigo-700 transition-colors" href="{% url 'page:product' %}">제품정보</a>
+            <a class="hover:text-indigo-700 transition-colors" href="{% url 'page:career' %}">인재채용</a>
+        </nav>
+        <a href="{% url 'page:plan' %}"
+           class="inline-flex items-center justify-center rounded-md bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white hover:bg-indigo-700 transition-colors">
+            파트너십 플랜
+        </a>
+    </div>
+</header>

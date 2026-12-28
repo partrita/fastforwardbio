@@ -1,36 +1,32 @@
 {% load static %}
 <!DOCTYPE html>
-<html lang="en">
-    <!--
-    ________________________________________________________________
-    // seychelles
-    // Product: https://demo.wickedtemplates.com/seychelles/seychelles.html
-    // Built by https://wickedtemplates.com
-    // The above copyright notice and this permission notice shall be included in all copies.
-    --------------------------------------------------------------
-    // Copyright 2020 Wicked Templates by Michael Andreuzza  Twitter: @Mike_Andreuzza (https://www.wickedtemplates.com)
-    ________________________________________________________________
-    -->
+<html lang="ko">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta http-equiv="X-UA-Compatible" content="ie=edge">
-                <meta name="theme-color" content="#0a165c">
-        <title>FastFowordBio</title>
+        <meta name="theme-color" content="#0a165c">
+        <title>{% block title %}FastForward Bio | 글로벌 바이오의약품 선도기업{% endblock %}</title>
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.0/jquery.min.js"></script>
-        <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic&display=swap" rel="stylesheet">
+        <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
         <style>
-        body {
-            font-family: 'Nanum Gothic', sans-serif;
-        }
+            :root {
+                font-family: "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+            }
+            html, body {
+                font-family: "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+                -webkit-font-smoothing: antialiased;
+                word-break: keep-all;
+            }
         </style>
         <link rel="shortcut icon" type="image/png" href="{% static 'favicon.ico' %}"/>
     </head>
-    <body>
-	{% include "page/nav.html" %}
-	{% block content%}
-	{% endblock content%}
-	{% include "page/footer.html" %}
-	</body>
+    <body class="bg-white text-slate-900 antialiased">
+        {% include "page/nav.html" %}
+        <main>
+            {% block content %}
+            {% endblock content %}
+        </main>
+        {% include "page/footer.html" %}
+    </body>
 </html>

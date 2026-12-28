@@ -1,51 +1,94 @@
-{% extends "page/base.html" %} {% load static %} {% block content %}
+{% extends "page/base.html" %}
+{% load static %}
+{% block title %}R&amp;D | FastForward Bio{% endblock %}
+{% block content %}
 
-<section class="py-5 bg-gray-100">
-  <div class="bg-gray-100 lg:py-12 lg:flex lg:justify-center">
-    <div
-      class="bg-gray-100 lg:mx-8 lg:flex lg:max-w-5xl lg:shadow-lg lg:rounded-lg"
-    >
-      <div class="lg:w-1/2">
-        <div
-          class="h-64 bg-cover lg:rounded-lg lg:h-full"
-          style="
-            background-image: url('https://images.unsplash.com/photo-1497493292307-31c376b6e479?ixlib=rb-1.2.1&auto=format&fit=crop&w=1351&q=80');
-          "
-        ></div>
-      </div>
-      <div class="py-12 px-6 max-w-xl lg:max-w-5xl lg:w-1/2">
-        <h2 class="text-3xl text-gray-800 font-bold">
-          생명공학<span class="text-indigo-600">연구소</span>
-        </h2>
-        <p class="mt-4 text-gray-600">
-          생명공학 연구소는 신약 후보물질 탐색, 유전자 재조합을 통한 세포주 개발
-          및 발현, 바이오의약품 대규모 생산, 품목 허가를 위한 동등성 평가, 제품
-          특성, 작용기전 연구 등 바이오 산업 전 과정에 걸쳐 축적한 연구 역량 및
-          기술을 보유하고 있습니다.
+<section class="bg-slate-950 text-white">
+    <div class="container mx-auto px-6 py-20 text-center">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-300">Research &amp; Development</span>
+        <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mt-3 mb-4">생명공학연구소</h1>
+        <p class="text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            신약 후보물질 탐색부터 유전자 재조합 세포주 개발, 대규모 공정 확립, 품목 허가용 동등성 평가까지 바이오 산업 전 주기의 독자 기술을 보유하고 있습니다.
         </p>
-        <div class="mt-8">
-          <a
-            href="#"
-            class="bg-gray-900 text-gray-100 px-5 py-3 font-semibold rounded"
-            >더 알아보기</a
-          >
-        </div>
-      </div>
     </div>
-  </div>
 </section>
-<section class="py-5 bg-white">
-        <section class="text-black">
-            <div class="container px-5 py-24 mx-auto">
-                <div class="xl:w-1/2 lg:w-3/4 w-full mx-auto text-center">
-                    <img class="inline-block w-20 h-20 text-gray-700 mb-8" src={% static 'logo.png'%} width="45" height="45">
-                    <p class="leading-relaxed text-lg">
-                    국내 최대 규모 R&D 전문 인력
-                    </p>
-                    <span class="inline-block h-1 w-10 rounded bg-indigo-500 mt-8 mb-6"></span>
-                    <h2 class="text-black font-medium title-font tracking-wider text-sm">전체 임직원의 133%</h2>
-                    
+
+<!-- Institute Card -->
+<section class="py-16 bg-slate-50">
+    <div class="container mx-auto px-6">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col lg:flex-row">
+            <div class="lg:w-1/2">
+                <img src="{% static 'img/feature1.jpg' %}" alt="FastForward Bio 생명공학연구소" class="w-full h-72 lg:h-full object-cover">
+            </div>
+            <div class="lg:w-1/2 p-10 lg:p-14 flex flex-col justify-center">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">
+                    차세대 항체 · <span class="text-indigo-700">ADC 플랫폼</span>
+                </h2>
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    자체 개발한 고발현 CHO 세포주 플랫폼(FastCell™)과 부위 특이적 링커 접합 기술(ForwardLink™)을 통해 기존 대비 높은 안정성과 치료 지수를 갖춘 신약 후보물질을 신속하게 도출합니다.
+                </p>
+                <div class="grid grid-cols-2 gap-4 pt-4 border-t border-slate-200">
+                    <div>
+                        <p class="text-2xl font-bold text-indigo-700">38%</p>
+                        <p class="text-xs text-slate-500 mt-0.5">전체 임직원 중 R&amp;D 인력 비중</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-bold text-indigo-700">64건</p>
+                        <p class="text-xs text-slate-500 mt-0.5">국내외 등록·출원 핵심 특허</p>
+                    </div>
                 </div>
             </div>
+        </div>
+    </div>
 </section>
+
+<!-- Pipeline Table -->
+<section class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="mb-10">
+            <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Pipeline</span>
+            <h2 class="text-3xl font-bold text-slate-900 mt-1">주요 연구개발 파이프라인</h2>
+            <p class="text-slate-600 text-sm mt-2">자가면역질환, 고형암, 희귀·중추신경계 질환 중심의 핵심 포트폴리오입니다.</p>
+        </div>
+        <div class="overflow-x-auto rounded-xl border border-slate-200">
+            <table class="w-full text-left text-sm">
+                <thead class="bg-slate-900 text-white">
+                    <tr>
+                        <th class="px-6 py-4 font-semibold">코드명</th>
+                        <th class="px-6 py-4 font-semibold">모달리티</th>
+                        <th class="px-6 py-4 font-semibold">적응증</th>
+                        <th class="px-6 py-4 font-semibold">개발 단계</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white">
+                    <tr class="hover:bg-slate-50">
+                        <td class="px-6 py-4 font-bold text-slate-900">FFB-101 (패스트시맙)</td>
+                        <td class="px-6 py-4 text-slate-600">항체 바이오시밀러</td>
+                        <td class="px-6 py-4 text-slate-600">류마티스 관절염 · 크론병</td>
+                        <td class="px-6 py-4"><span class="rounded-full bg-emerald-100 text-emerald-800 px-3 py-1 text-xs font-semibold">글로벌 허가 완료</span></td>
+                    </tr>
+                    <tr class="hover:bg-slate-50">
+                        <td class="px-6 py-4 font-bold text-slate-900">FFB-204</td>
+                        <td class="px-6 py-4 text-slate-600">이중특이항체 (BsAb)</td>
+                        <td class="px-6 py-4 text-slate-600">진행성 고형암</td>
+                        <td class="px-6 py-4"><span class="rounded-full bg-indigo-100 text-indigo-800 px-3 py-1 text-xs font-semibold">글로벌 임상 2상</span></td>
+                    </tr>
+                    <tr class="hover:bg-slate-50">
+                        <td class="px-6 py-4 font-bold text-slate-900">FFB-308</td>
+                        <td class="px-6 py-4 text-slate-600">항체-약물 접합체 (ADC)</td>
+                        <td class="px-6 py-4 text-slate-600">HER2 저발현 유방암</td>
+                        <td class="px-6 py-4"><span class="rounded-full bg-blue-100 text-blue-800 px-3 py-1 text-xs font-semibold">임상 1상</span></td>
+                    </tr>
+                    <tr class="hover:bg-slate-50">
+                        <td class="px-6 py-4 font-bold text-slate-900">FFB-412</td>
+                        <td class="px-6 py-4 text-slate-600">단일클론항체 (mAb)</td>
+                        <td class="px-6 py-4 text-slate-600">퇴행성 신경질환</td>
+                        <td class="px-6 py-4"><span class="rounded-full bg-slate-100 text-slate-700 px-3 py-1 text-xs font-semibold">비임상 GLP 독성</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
 {% endblock %}

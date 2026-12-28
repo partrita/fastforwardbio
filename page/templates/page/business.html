@@ -1,54 +1,75 @@
-{% extends "page/base.html" %} {% load static %} {% block content %}
-<section class="text-black">
-  <div
-    class="container mx-auto flex px-5 pt-24 items-center justify-center flex-col"
-  >
-    <div class="text-center lg:w-2/3 w-full">
-      <h1
-        class="title-font sm:text-4xl text-3xl mb-4 font-medium text-black font-mono"
-      >
-        Biosimilar
-      </h1>
-      <p class="leading-relaxed mb-8 font-normal">
-        환자들에게 합리적 비용의 고품질 바이오의약품 치료기회를 제공합니다.
-      </p>
-      <div class="flex justify-center">
-        <button
-          class="border-2 border-white text-white block rounded-sm font-bold py-4 px-6 mr-2 flex items-center hover:bg-gray-900 hover:text-pink-500 transition ease-in-out duration-700 mb-20"
-        >
-          Show me
-        </button>
-      </div>
+{% extends "page/base.html" %}
+{% load static %}
+{% block title %}사업영역 | FastForward Bio{% endblock %}
+{% block content %}
+
+<section class="bg-slate-950 text-white">
+    <div class="container mx-auto px-6 py-20 text-center">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-300">Business Areas</span>
+        <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mt-3 mb-4">바이오시밀러 &amp; 글로벌 CDMO</h1>
+        <p class="text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            합리적 비용의 고품질 항체 바이오시밀러 개발부터 글로벌 기준을 충족하는 위탁개발생산까지, 통합 바이오 솔루션을 제공합니다.
+        </p>
     </div>
-  </div>
 </section>
-<style>
-  .bg-dots{
-    background-image: url(https://assets-global.website-files.com/5b5a66e9f3166b36708705fa/5dea7a12bb83ab1f13040de5_cx-dots.svg);
-    background-repeat: no-repeat
-  }
-</style>
 
-<div class="bg-gray-100 m-auto max-w-6xl p-12">
-   <div class="flex flex-col md:flex-row">
-      <div class="md:w-1/2 max-w-md flex flex-col justify-center">
-         <div class="md:text-5xl text-2xl uppercase font-black">
-         퍼스트 무버를 넘어 게임 체인저로</div>
-         <div class="text-xl mt-4">세계 최초로 항체 바이오시밀러인 시마를 글로벌 시장에 선보이며 합리적인 비용으로 더 많은 환자에게 치료 혜택을 제공함으로써 사회경제적 혁신을 이루었습니다. </div>
-         <div class="my-5 h-16">
-            <div class="shadow-md font-medium py-2 px-4 text-yellow-100
-               cursor-pointer bg-red-400 hover:bg-red-500 rounded text-lg text-center w-48">자세히 알아보기</div>
-         </div>
-      </div>
-
-      <div class="flex md:justify-end w-full md:w-1/2 -mt-5">
-         <div class="">
-            <div class="shadow-2xl max-w-md z-10 rounded-full mt-6 ml-4">
-               <img alt="card img" class="rounded-t" src="{% static 'img/card_img.jpg'%}"> 
-               <div class="text-2xl p-10 bg-white"><img alt="quote" class="float-left mr-1" src="https://assets-global.website-files.com/5b5a66e9f3166b36708705fa/5cf8fb1f994fb7168d0d66fb_quote-intro.svg"> 누적 처방 기록과 장기 임상 결과를 통해 효능과 안전성을 입증한 시마는 전세계 의약품 규제 기관과 환자의 신뢰를 받고있는 최초의 항체 바이오시밀러입니다. </div>
+<!-- Highlight Card -->
+<section class="py-20 bg-slate-50">
+    <div class="container mx-auto px-6">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col lg:flex-row">
+            <div class="lg:w-1/2 p-10 lg:p-14 flex flex-col justify-center">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600">Flagship Business</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2 mb-5 leading-tight">
+                    퍼스트 무버를 넘어<br>게임 체인저로
+                </h2>
+                <p class="text-slate-600 leading-relaxed mb-8">
+                    자가면역질환 치료용 항체 바이오시밀러 ‘패스트시맙(Fastsimab)’을 글로벌 시장에 성공적으로 선보이며, 합리적인 비용으로 더 많은 환자에게 치료 혜택을 제공함으로써 의료 접근성의 혁신을 이끌었습니다.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="{% url 'page:product' %}"
+                       class="rounded-md bg-slate-900 px-6 py-3 text-sm font-semibold text-white hover:bg-indigo-700 transition-colors">
+                        제품 상세 보기
+                    </a>
+                    <a href="{% url 'page:plan' %}"
+                       class="rounded-md border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-800 hover:bg-slate-50 transition-colors">
+                        CDMO 문의하기
+                    </a>
+                </div>
             </div>
-         </div>
-      </div>
-   </div>
-</div>
+            <div class="lg:w-1/2 bg-slate-100 flex flex-col">
+                <img alt="FastForward Bio 바이오시밀러 연구" class="w-full h-72 lg:h-full object-cover" src="{% static 'img/card_img.jpg' %}">
+                <div class="p-8 bg-indigo-950 text-indigo-100 text-sm leading-relaxed">
+                    “누적 처방 기록과 장기 임상 결과를 통해 동등한 효능과 안전성을 입증한 패스트시맙은 전 세계 의약품 규제 기관과 의료진의 신뢰를 받고 있습니다.”
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 3 Pillars -->
+<section class="py-20 bg-white">
+    <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="p-8 rounded-xl border border-slate-200">
+                <h3 class="text-xl font-bold text-slate-900 mb-3">항체 바이오시밀러</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    자가면역질환·종양학 분야의 블록버스터 항체 의약품을 대상으로 고수율 세포주와 정밀 분석 기술을 적용해 글로벌 동등성 임상을 수행합니다.
+                </p>
+            </div>
+            <div class="p-8 rounded-xl border border-slate-200">
+                <h3 class="text-xl font-bold text-slate-900 mb-3">CDO (위탁개발)</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    유전자 서열 확보부터 세포주 구축, 배양·정제 공정 최적화, 제형 개발, IND 제출용 데이터 패키지까지 평균 9개월 내 완료합니다.
+                </p>
+            </div>
+            <div class="p-8 rounded-xl border border-slate-200">
+                <h3 class="text-xl font-bold text-slate-900 mb-3">CMO (위탁생산)</h3>
+                <p class="text-slate-600 text-sm leading-relaxed">
+                    총 240,000L 규모의 cGMP 바이오리액터와 무균 바이알·프리필드시린지 충전 라인을 통해 임상 및 상업 물량을 안정적으로 공급합니다.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
 {% endblock %}

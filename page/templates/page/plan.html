@@ -1,115 +1,76 @@
-{% extends "page/base.html" %} {% load static %} {% block content %}
-<section class="py-20 bg-gray-100">
-  <div
-    class="container flex flex-wrap pt-4 pb-10 m-auto mt-6 md:mt-15 lg:px-12 xl:px-16"
-  >
-    <div class="w-full px-0 lg:px-4">
-      <h2
-        class="px-12 text-base font-bold text-center md:text-2xl text-gray-900"
-      >
-        당신의 과금 계획은 무엇이죠?
-      </h2>
-      <p class="py-1 text-sm text-center text-gray-700 mb-10">
-        신용대출 폭증에, 금융당국 고소득·고신용자 대출부터 최근 은행들은 몇 분 만에 대출을 해줘 ‘컵라면 대출’로도 불리는 비대면 전용 신용대출을 내놓고 있다. 
-      </p>
-      <div class="flex flex-wrap items-center justify-center py-4 pt-4">
-        <div class="w-full p-4 md:w-1/2 lg:w-1/4 plan-card">
-          <label
-            class="flex flex-col rounded-lg shadow-lg group relative cursor-pointer hover:shadow-2xl"
-          >
-            <div class="w-full px-4 py-6 rounded-t-lg card-section-1">
-              <h3
-                class="mx-auto text-base font-semibold text-center underline text-blue-500 group-hover:text-white"
-              >
-                표준 대출
-              </h3>
-              <p
-                class="text-5xl font-bold text-center group-hover:text-white text-blue-500"
-              >
-                $25.<span class="text-3xl">00</span>
-              </p>
-              <p
-                class="text-xs text-center uppercase group-hover:text-white text-blue-500"
-              >
-                MONTHLY
-              </p>
-            </div>
-            <div
-              class="flex flex-col items-center justify-center w-full h-full py-6 rounded-b-lg bg-blue-500"
-            >
-              <p class="text-xl text-white">1 months</p>
-              <button
-                class="w-5/6 py-2 mt-2 font-semibold text-center uppercase bg-white border border-transparent rounded text-blue-500"
-              >
-                바로 시작
-              </button>
-            </div>
-          </label>
-        </div>
+{% extends "page/base.html" %}
+{% load static %}
+{% block title %}파트너십 플랜 | FastForward Bio{% endblock %}
+{% block content %}
 
-        <div class="w-full p-4 md:w-1/2 lg:w-1/4">
-          <label
-            class="flex flex-col rounded-lg shadow-lg relative cursor-pointer hover:shadow-2xl"
-          >
-            <div class="w-full px-4 py-8 rounded-t-lg bg-blue-500">
-              <h3
-                class="mx-auto text-base font-semibold text-center underline text-white group-hover:text-white"
-              >
-                프리미엄
-              </h3>
-              <p class="text-5xl font-bold text-center text-white">
-                $21.<span class="text-3xl">95</span>
-              </p>
-              <p class="text-xs text-center uppercase text-white">monthly</p>
-            </div>
-            <div
-              class="flex flex-col items-center justify-center w-full h-full py-6 rounded-b-lg bg-blue-700"
-            >
-              <p class="text-xl text-white">3 months</p>
-              <button
-                class="w-5/6 py-2 mt-2 font-semibold text-center uppercase bg-white border border-transparent rounded text-blue-500"
-              >
-                Save 15%
-              </button>
-            </div>
-          </label>
-        </div>
-
-        <div class="w-full p-4 md:w-1/2 lg:w-1/4 plan-card">
-          <label
-            class="flex flex-col rounded-lg shadow-lg group card-group relative hover:bg-jblue-secondary cursor-pointer hover:shadow-2xl"
-          >
-            <div class="w-full px-4 py-6 rounded-t-lg card-section-1">
-              <h3
-                class="mx-auto text-base font-semibold text-center underline text-blue-500 group-hover:text-white"
-              >
-                Elite
-              </h3>
-              <p
-                class="text-5xl font-bold text-center group-hover:text-white text-blue-500"
-              >
-                $19.<span class="text-3xl">45</span>
-              </p>
-              <p
-                class="text-xs text-center uppercase group-hover:text-white text-blue-500"
-              >
-                monthly
-              </p>
-            </div>
-            <div
-              class="flex flex-col items-center justify-center w-full h-full py-6 rounded-b-lg bg-blue-500"
-            >
-              <p class="text-xl text-white">6 months</p>
-              <button
-                class="w-5/6 py-2 mt-2 font-semibold text-center uppercase bg-white border border-transparent rounded text-blue-500"
-              >
-                Save 25%
-              </button>
-            </div>
-          </label>
-        </div>
-      </div>
+<section class="bg-slate-950 text-white">
+    <div class="container mx-auto px-6 py-20 text-center">
+        <span class="text-xs font-bold uppercase tracking-widest text-indigo-300">CDMO Partnership</span>
+        <h1 class="text-4xl sm:text-5xl font-bold tracking-tight mt-3 mb-4">맞춤형 CDMO 파트너십 플랜</h1>
+        <p class="text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            초기 타당성 검증부터 IND 제출용 위탁개발, 글로벌 상업 생산까지 신약 개발 단계에 최적화된 협력 프로그램을 제안합니다.
+        </p>
     </div>
-  </div>
 </section>
+
+<section class="py-20 bg-slate-50">
+    <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+            <!-- Feasibility -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm flex flex-col">
+                <h2 class="text-xl font-bold text-slate-900">Feasibility Study</h2>
+                <p class="text-sm text-slate-500 mt-1 mb-6">초기 후보물질 타당성 검증</p>
+                <p class="text-3xl font-bold text-slate-900 mb-6">맞춤 견적</p>
+                <ul class="space-y-3 text-sm text-slate-600 flex-grow mb-8">
+                    <li>• 항체·단백질 발현 가능성 평가</li>
+                    <li>• 초기 배양·정제 조건 스크리닝</li>
+                    <li>• 핵심 품질 특성(CQA) 기초 분석</li>
+                    <li>• 약 8주 내 결과 리포트 제공</li>
+                </ul>
+                <a href="mailto:bd@fastforwardbio.example"
+                   class="w-full inline-flex items-center justify-center rounded-md border-2 border-slate-900 px-4 py-3 text-sm font-semibold text-slate-900 hover:bg-slate-900 hover:text-white transition-colors">
+                    상담 신청
+                </a>
+            </div>
+
+            <!-- CDO Highlight -->
+            <div class="bg-indigo-700 text-white rounded-2xl p-8 shadow-xl flex flex-col ring-4 ring-indigo-200">
+                <div class="flex items-center justify-between mb-1">
+                    <h2 class="text-xl font-bold">CDO Accelerated</h2>
+                    <span class="rounded-full bg-white/20 px-3 py-0.5 text-xs font-semibold">추천</span>
+                </div>
+                <p class="text-sm text-indigo-100 mb-6">세포주 개발 ~ IND 패키지</p>
+                <p class="text-3xl font-bold mb-6">9개월 표준 트랙</p>
+                <ul class="space-y-3 text-sm text-indigo-50 flex-grow mb-8">
+                    <li>• FastCell™ 고발현 CHO 세포주 구축</li>
+                    <li>• USP/DSP 공정 최적화 및 스케일업</li>
+                    <li>• 분석법 개발·밸리데이션 및 제형 연구</li>
+                    <li>• FDA/EMA/MFDS IND 대응 CMC 지원</li>
+                </ul>
+                <a href="mailto:bd@fastforwardbio.example"
+                   class="w-full inline-flex items-center justify-center rounded-md bg-white px-4 py-3 text-sm font-bold text-indigo-700 hover:bg-indigo-50 transition-colors">
+                    프로젝트 제안 요청
+                </a>
+            </div>
+
+            <!-- Commercial -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-8 shadow-sm flex flex-col">
+                <h2 class="text-xl font-bold text-slate-900">cGMP Commercial</h2>
+                <p class="text-sm text-slate-500 mt-1 mb-6">임상 3상 및 상업 생산</p>
+                <p class="text-3xl font-bold text-slate-900 mb-6">장기 공급 계약</p>
+                <ul class="space-y-3 text-sm text-slate-600 flex-grow mb-8">
+                    <li>• 2,000L ~ 15,000L 배치 생산 유연 지원</li>
+                    <li>• PPQ 밸리데이션 및 규제 실사 대응</li>
+                    <li>• 무균 바이알 · 프리필드시린지 충전(DP)</li>
+                    <li>• 전담 PM 및 글로벌 콜드체인 출하</li>
+                </ul>
+                <a href="mailto:bd@fastforwardbio.example"
+                   class="w-full inline-flex items-center justify-center rounded-md border-2 border-slate-900 px-4 py-3 text-sm font-semibold text-slate-900 hover:bg-slate-900 hover:text-white transition-colors">
+                    생산 슬롯 문의
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
 {% endblock %}
