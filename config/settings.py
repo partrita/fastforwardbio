@@ -27,7 +27,9 @@ DEBUG = True
 
 ALLOWED_HOSTS = [
     'katy.pythonanywhere.com',
+    'fastforwardbio.onrender.com',
     '127.0.0.1',
+    'localhost',
 ]
 
 
